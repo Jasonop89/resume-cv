@@ -1,4 +1,4 @@
-# Ouk Liheng — CV Website
+# Resume — CV Website
 
 A minimal, responsive, print-friendly CV website for **Ouk Liheng**, Telecommunication & Network Engineering undergraduate at the Institute of Technology of Cambodia.
 
